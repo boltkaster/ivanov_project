@@ -15,7 +15,7 @@
 <script>
 import { RouterView } from 'vue-router'
 import './assets/main.css'
-
+import InfoCard from './components/InfoCard.vue'
 import TheNavigation from './components/TheNavigation.vue'
 import AppFooter from './components/AppFooter.vue'
 

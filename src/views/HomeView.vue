@@ -6,5 +6,18 @@
 
 
 <script>
+import InfoCard from '@/components/InfoCard.vue'
+
+export default {
+  name: 'HomeView',
+  components: {
+    InfoCard
+  },
+  methods: {
+    goToAbout() {
+      this.$router.push('/about')
+    }
+  }
+}
 </script>
     
