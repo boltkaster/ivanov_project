@@ -22,7 +22,7 @@ html, body {
 body {
   padding: 0;
   margin: 0;
-  margin-top: 70px;
+  margin-top: 62px;
   background: #eee;
 }
 #app {
@@ -50,48 +50,79 @@ a:visited {
 }
 
 /* Navigation */
+/* Navbar */
 #nav {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  margin-top: 0;
-  padding: 30px;
-  background: #2c3e50;
+  padding: 15px 40px;
+  background: rgba(30, 50, 70, 0.85); /* semi-transparent dark blue */
   color: white;
   display: flex;
+  justify-content: center;
+  gap: 40px;
   align-items: center;
-  border-bottom: 5px solid #4e6c71;
-  z-index: 2;
-  margin-bottom: 0;
+  justify-content: space-between;
+  border-bottom: 2px solid #1e88e5; /* subtle highlight */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* subtle shadow */
+  z-index: 10;
+  backdrop-filter: blur(6px); /* soft blur of background */
+  border-radius: 0 0 12px 12px; /* rounded bottom corners */
+  transition: background 0.3s ease, box-shadow 0.3s ease;
 }
+
+/* Container for logo + links + empty filler to center links */
+#nav .nav-left {
+  flex: 1; /* logo side */
+}
+#nav .nav-center {
+  flex: 2; /* links side, takes more space to center them */
+  display: flex;
+  justify-content: center; /* centers links */
+  gap: 20px; /* spacing between links */
+}
+#nav .nav-right {
+  flex: 1; /* empty or additional icons on right if needed */
+}
+
+#nav:hover {
+  background: rgba(30, 50, 70, 0.95); /* slightly darker on hover */
+}
+
 #nav a {
   display: inline-block;
   margin-right: 20px;
-  color: white;
-  opacity: 0.7;
-  transition: 0.2 ease color;
+  color: #f5f5f5;
+  opacity: 0.85;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  font-weight: 500;
 }
+
+#nav a:hover,
+#nav a.router-link-active {
+  color: #1e88e5;
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
 #nav .home-link {
-  color: whitesmoke;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   font-weight: bold;
+  color: #ffffff;
 }
+
 #nav .home-link.router-link-exact-active,
 #nav .home-link:hover {
-  color: greenyellow;
-  font-size: 1.4rem;
-  font-weight: bold;
+  color: #1e88e5;
 }
-#nav a.router-link-active,
-#nav a:hover {
-  color:green;
-  opacity: 1;
-}
+
 #logo {
   font-weight: bold;
-  font-size: 1.5rem;
-  opacity: 1 !important;
+  font-size: 1.8rem;
+  color: #ffffff;
 }
 
 a {
