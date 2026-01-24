@@ -17,6 +17,11 @@ const router = createRouter({
       path: '/fish',
       name: 'fish',
       component: () => import('../views/Fish.vue')
+    },
+    {
+      path: '/about',
+      name: 'about',
+      component: () => import('../views/About.vue')
     }
   ]
 })

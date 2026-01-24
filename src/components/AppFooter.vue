@@ -5,7 +5,7 @@
       <!-- Left: App name -->
       <div class="footer-section">
         <h3 class="footer-title">{{ appName }}</h3>
-        <p class="footer-copy">© {{ currentYear }} All rights reserved</p>
+        <p class="footer-copy">© {{ currentYear }} Volodymyr Ivanov</p>
       </div>
 
       <!-- Center: Button to toggle InfoCard -->
@@ -45,7 +45,7 @@ export default {
 
   data() {
     return {
-      appName: 'My Vue Project',
+      appName: 'Blue Depth Aquarium',
       showCard: false
     }
   },
