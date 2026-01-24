@@ -9,6 +9,7 @@
         <PageHeader
           title="Začiatočnícke ryby"
           subtitle="Odporúčané druhy pre vaše prvé akvárium"
+          backgroundImage="/images/blue.jpg"
         />
   
         <!-- Content box -->
@@ -65,7 +66,20 @@
               </InfoCard>
             </div>
           </section>
-  
+          <h2>Iné ryby, ktoré by vám mohli vyhovovať</h2>
+<Table
+  :columns="['Name', 'Size', 'Compatibility', 'Notes']"
+  :rows="[
+    { Name: 'Neónka', Size: '3 cm', Compatibility: 'Peaceful', Notes: 'Vyžaduje mierne kyslú vodu, ideálne do skupiny 6+' },
+    { Name: 'Gupka', Size: '4 cm', Compatibility: 'Peaceful', Notes: 'Farebné a aktívne, dobre sa množia' },
+    { Name: 'Betta', Size: '6 cm', Compatibility: 'Aggressive to males', Notes: 'Samce neznášajú iných samcov, vhodné do samostatnej nádrže' },
+    { Name: 'Mečúň (Swordtail)', Size: '5-6 cm', Compatibility: 'Peaceful', Notes: 'Odolný, dobre sa kombinuje s gupkami a neonkami' },
+    { Name: 'Platy', Size: '4-5 cm', Compatibility: 'Peaceful', Notes: 'Mierne nenáročné, vhodné do spoločenského akvária' },
+    { Name: 'Danio pruhovaný (Zebra Danio)', Size: '4-5 cm', Compatibility: 'Peaceful', Notes: 'Veľmi aktívny, vyžaduje priestor na plávanie' },
+    { Name: 'Corydoras', Size: '5-6 cm', Compatibility: 'Peaceful', Notes: 'Dná ryba, čistí spodok akvária, veľmi mierumilovná' },
+    { Name: 'Molinezia', Size: '5-7 cm', Compatibility: 'Peaceful', Notes: 'Farebná a odolná, vhodná pre začiatočníkov' }
+  ]"
+/>
           <!-- Fish Care Tips -->
           <section class="fish-tips">
             <h2>Tipy pre začiatočníkov</h2>
@@ -76,8 +90,7 @@
               <li>Neprenášajte ryby naraz do nového akvária – postupná aklimatizácia je dôležitá.</li>
               <li>Pravidelne čistite akvárium a kontrolujte zdravotný stav rýb.</li>
             </ul>
-          </section>
-  
+          </section>  
           <!-- Call to action -->
           <section class="home-cta">
             <p>
@@ -95,12 +108,13 @@
   <script>
   import InfoCard from '@/components/InfoCard.vue'
   import PageHeader from '@/components/PageHeader.vue'
-  
+  import Table from '@/components/Table.vue'
   export default {
     name: 'Fish',
     components: {
       InfoCard,
-      PageHeader
+      PageHeader,
+      Table
     },
     methods: {
       goToAbout() {

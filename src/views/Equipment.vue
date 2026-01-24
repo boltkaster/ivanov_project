@@ -9,7 +9,7 @@
         <PageHeader
           title="Začiatočnícke akváriové vybavenie"
           subtitle="Tipy a odporúčania pre vaše prvé akvárium"
-          backgroundImage="/images/equipment-header.jpg"
+        backgroundImage="/images/blue.jpg"
         />
   
         <!-- Content box -->
@@ -70,7 +70,21 @@
               </InfoCard>
             </div>
           </section>
-  
+          <h2>Odporúčané vybavenie pre začiatočníkov</h2>
+<Table
+  :columns="['Equipment', 'Purpose', 'Price Range', 'Notes']"
+  :rows="[
+    { Equipment: 'Filter', Purpose: 'Udržiava čistú vodu a cirkuláciu', 'Price Range': '20-50€', Notes: 'Zvoľte vhodný výkon podľa veľkosti akvária' },
+    { Equipment: 'Heater', Purpose: 'Udržuje stabilnú teplotu vody', 'Price Range': '15-40€', Notes: 'Vhodné pre tropické ryby, nastaviteľný termostat' },
+    { Equipment: 'Lighting', Purpose: 'Poskytuje svetlo pre rastliny a ryby', 'Price Range': '20-60€', Notes: 'LED svetlá sú úsporné a farebné' },
+    { Equipment: 'Gravel/Substrate', Purpose: 'Dekorácia a podklad pre rastliny', 'Price Range': '10-30€', Notes: 'Tmavšie farby zvýraznia ryby, dobre pre korene rastlín' },
+    { Equipment: 'Water Test Kit', Purpose: 'Kontrola kvality vody', 'Price Range': '15-35€', Notes: 'Merajte pH, tvrdosť, amoniak, dusitany' },
+    { Equipment: 'Aquarium Thermometer', Purpose: 'Monitoruje teplotu vody', 'Price Range': '5-10€', Notes: 'Ideálne digitálne alebo klasické plávajúce' },
+    { Equipment: 'Air Pump & Air Stone', Purpose: 'Zvyšuje kyslík vo vode a cirkuláciu', 'Price Range': '10-25€', Notes: 'Vhodné pre husté osadenie alebo malé akváriá' },
+    { Equipment: 'Decorations/Plants', Purpose: 'Úkryty pre ryby a estetika', 'Price Range': '10-50€', Notes: 'Rastliny aj umelé, dbajte na bezpečné materiály' }
+  ]"
+/>
+
           <!-- Tips section -->
           <section class="equipment-tips">
             <h2>Tipy pre začiatočníkov</h2>
@@ -100,12 +114,13 @@
   <script>
   import InfoCard from '@/components/InfoCard.vue'
   import PageHeader from '@/components/PageHeader.vue'
-  
+  import Table from '@/components/Table.vue'
   export default {
     name: 'EquipmentView',
     components: {
       InfoCard,
-      PageHeader
+      PageHeader,
+      Table
     },
     methods: {
       goToAbout() {
