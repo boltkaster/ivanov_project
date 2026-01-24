@@ -431,6 +431,18 @@ a {
   opacity: 0.9;
 }
 
+.info-card a {
+  color: #0fcbff; /* bright white for readability */
+  text-decoration: underline; /* optional, makes it stand out */
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.info-card a:hover {
+  color: #1e88e5; /* nice blue highlight on hover */
+}
+
+
 /* Button inside InfoCard */
 .info-card-button {
   margin-top: 1rem;
