@@ -9,9 +9,14 @@ const router = createRouter({
       component: () => import('../views/HomeView.vue')
     },
     {
-      path: '/page1',
-      name: 'page1',
-      component: () => import('../views/Page1.vue')
+      path: '/equipment',
+      name: 'equipment',
+      component: () => import('../views/Equipment.vue')
+    },
+    {
+      path: '/fish',
+      name: 'fish',
+      component: () => import('../views/Fish.vue')
     }
   ]
 })

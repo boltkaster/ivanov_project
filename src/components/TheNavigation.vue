@@ -1,7 +1,8 @@
 <template>
   <nav id="nav">
     <RouterLink to="/" class="home-link">Home</RouterLink>
-    <RouterLink to="/page1">Brazil</RouterLink>
+    <RouterLink to="/equipment">Equipment</RouterLink>
+    <RouterLink to="/fish">Fish</RouterLink>
   </nav>
 </template>
 

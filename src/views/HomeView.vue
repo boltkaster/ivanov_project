@@ -30,6 +30,44 @@
           </p>
         </section>
 
+        <!-- Recommendations section -->
+        <section class="home-recommendations">
+          <h2>Odporúčania pre vaše akvárium</h2>
+          <p>
+            Na tejto stránke nájdete tipy a odporúčania, ako správne zariadiť
+            vaše domáce akvárium. Či už ide o výber vhodných rýb, dekorácií
+            alebo potrebného vybavenia, poradíme vám krok za krokom.
+          </p>
+
+          <p>
+            Správne vybavenie akvária je kľúčové pre zdravý život rýb. Od
+            filtrov, ohrievačov, svetelných systémov až po dekorácie – všetko
+            má svoj význam pre stabilitu a estetiku akvária.
+          </p>
+
+          <img
+            src="/images/equipment.png"
+            alt="Akváriové vybavenie"
+            style="max-width: 100%; border-radius: 8px; margin: 1rem 0;"
+          />
+
+          <p>
+            Vybrané druhy rýb môžu spolu bezpečne koexistovať, ale je dôležité
+            brať ohľad na veľkosť akvária, povahu rýb a ich potreby.
+          </p>
+
+          <img
+            src="/images/fish-tank.jpg"
+            alt="Ryby v akváriu"
+            style="max-width: 100%; border-radius: 8px; margin: 1rem 0;"
+          />
+
+          <p>
+            Pravidelná starostlivosť, údržba vody a správna strava sú nevyhnutné
+            pre krásne a zdravé akvárium.
+          </p>
+        </section>
+
         <!-- Highlights with InfoCards -->
         <section class="home-highlights">
           <h2>Čo u nás nájdete</h2>
