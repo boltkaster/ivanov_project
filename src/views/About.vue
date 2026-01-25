@@ -1,20 +1,15 @@
 <template>
-    <!-- Page-level background -->
     <div
       class="page-background"
       style="background-image: url('/images/background4.jpg')"
     >
       <div class="home">
-        <!-- PageHeader -->
         <PageHeader
           title="O projekte"
           subtitle="Prečo sme vytvorili Blue Depth Aquarium"
         backgroundImage="/images/blue.jpg"
         />
-  
-        <!-- Content box -->
         <div class="content-box">
-          <!-- Introduction -->
           <section class="about-intro">
             <h2>Prečo táto stránka vznikla</h2>
             <p>
@@ -30,7 +25,6 @@
             </p>
           </section>
   
-          <!-- Project Features -->
           <section class="about-features">
             <h2>Čo nájdete na stránke</h2>
             <div class="home-cards">
@@ -54,7 +48,6 @@
             </div>
           </section>
   
-          <!-- Motivation -->
           <section class="about-motivation">
             <h2>Prečo som sa rozhodol pomôcť</h2>
             <p>
@@ -67,7 +60,6 @@
             </p>
           </section>
   
-          <!-- Social Media Links -->
           <section class="about-socials">
             <h2>Sledujte nás</h2>
             <p>Pre viac tipov a aktualít nás nájdete aj na sociálnych sieťach:</p>
@@ -92,7 +84,6 @@
             </div>
           </section>
   
-          <!-- Call to action -->
           <section class="home-cta">
             <p>
               Chcete sa dozvedieť viac alebo nám napísať spätnú väzbu?
@@ -101,7 +92,7 @@
               Kontaktujte nás
             </button>
           </section>
-        </div> <!-- end content-box -->
+        </div>
       </div>
     </div>
   </template>
@@ -118,7 +109,7 @@
     },
     methods: {
       goToContact() {
-        this.$router.push('/contact') // placeholder page
+        this.$router.push('/contact')
       }
     }
   }

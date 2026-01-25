@@ -2,20 +2,17 @@
   <footer class="footer">
     <div class="footer-container">
 
-      <!-- Left: App name -->
       <div class="footer-section">
         <h3 class="footer-title">{{ appName }}</h3>
         <p class="footer-copy">© {{ currentYear }} Volodymyr Ivanov</p>
       </div>
 
-      <!-- Center: Button to toggle InfoCard -->
       <div class="footer-section footer-links">
         <button class="footer-link" @click="toggleCard">
           About this project
         </button>
       </div>
 
-<!-- Right: InfoCard -->
 <div class="footer-section footer-card">
   <InfoCard v-if="showCard" title="O projekte">
     <p>

@@ -49,7 +49,6 @@ a:visited {
   justify-content: space-between;
 }
 
-/* Navigation */
 /* Navbar */
 #nav {
   position: fixed;
@@ -57,37 +56,36 @@ a:visited {
   left: 0;
   right: 0;
   padding: 15px 40px;
-  background: rgba(30, 50, 70, 0.85); /* semi-transparent dark blue */
+  background: rgba(30, 50, 70, 0.85);
   color: white;
   display: flex;
   justify-content: center;
   gap: 40px;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 2px solid #1e88e5; /* subtle highlight */
-  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* subtle shadow */
+  border-bottom: 2px solid #1e88e5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
   z-index: 10;
-  backdrop-filter: blur(6px); /* soft blur of background */
-  border-radius: 0 0 12px 12px; /* rounded bottom corners */
+  backdrop-filter: blur(6px);
+  border-radius: 0 0 12px 12px;
   transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Container for logo + links + empty filler to center links */
 #nav .nav-left {
   flex: 1; /* logo side */
 }
 #nav .nav-center {
-  flex: 2; /* links side, takes more space to center them */
+  flex: 2;
   display: flex;
-  justify-content: center; /* centers links */
-  gap: 20px; /* spacing between links */
+  justify-content: center;
+  gap: 20px;
 }
 #nav .nav-right {
-  flex: 1; /* empty or additional icons on right if needed */
+  flex: 1;
 }
 
 #nav:hover {
-  background: rgba(30, 50, 70, 0.95); /* slightly darker on hover */
+  background: rgba(30, 50, 70, 0.95);
 }
 
 #nav a {
@@ -131,7 +129,6 @@ a {
 }
 
 /* Home */
-
 .home-intro,
 .home-highlights,
 .home-cta {
@@ -169,82 +166,22 @@ a {
   opacity: 0.85;
 }
 
-/*Modal Overlay*/
-.modal-overlay:before {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.7);
-  z-index: 3;
-}
-.modal-overlay-content {
-  border-radius: 3px;
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 3;
-  min-width: 300px;
-  max-width: 800px;
-  background: white;
-  padding: 15px;
-  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.3);
-}
-.close {
-  position: absolute;
-  top: 0px;
-  right: 10px;
-  padding: 10px;
-  font-size: 1.4rem;
-}
-
-.go-back {
-  display: inline-block;
-  margin-bottom: 15px;
-}
-/* Form */
-.form{
-  display:flex;
-  flex-direction: column;
-  max-width:400px;
-  margin: 0 auto;
-}
-
-.input{
-  border: 1px solid gray;
-  padding: 10px;
-  margin-bottom:20px;
-  border-radius:5px;
-}
-
-.btn{
-  background-color:#2c3e50;
-  color: white;
-  padding: 10px;
-  border-radius: 5px;
-  border:none;
-}
-
 /* Image Background */
-
 .page-background {
   position: relative;
-  min-height: 100vh; /* cover full page */
+  min-height: 100vh;
   background-size: cover;
   padding: 0;
   background-position: center;
-  background-attachment: fixed; /* optional parallax effect */
+  background-attachment: fixed;
 }
 
 .page-background::before {
   content: '';
   position: absolute;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.4); /* dark overlay */
-  backdrop-filter: blur(4px); /* blur the background */
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   z-index: 0;
 }
@@ -252,11 +189,10 @@ a {
 .page-background > .home {
   position: relative;
   z-index: 1;
-  padding-bottom: 2rem;  /* ensure all content is above overlay */
+  padding-bottom: 2rem;
 }
 
 /* Content Box */
-
 .content-box {
   background: white;
   padding: 2rem;
@@ -281,13 +217,12 @@ a {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Table */
 
 /* Table */
 .custom-table {
   width: 100%;
   border-collapse: collapse;
-  background: var(--content-bg); /* changeable via theme */
+  background: var(--content-bg);
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -297,36 +232,36 @@ a {
 .custom-table td {
   padding: 0.8rem 1rem;
   text-align: left;
-  color: var(--text-color); /* update text for theme */
+  color: var(--text-color);
 }
 
 .custom-table thead {
-  background: #1e88e5; /* keep header consistent */
+  background: #1e88e5;
   color: #fff;
 }
 
 .custom-table tbody tr:nth-child(even) {
-  background: rgba(255,255,255,0.05); /* subtle alternating row color for dark/light */
+  background: rgba(255,255,255,0.05);
 }
 
 .custom-table tbody tr:hover {
-  background: rgba(30, 136, 229, 0.1); /* hover effect consistent in both themes */
+  background: rgba(30, 136, 229, 0.1);
 }
 
 
 /* PageHeader */
 .page-header {
   position: relative;
-  height: 30vh; /* or 50vh, depending on design */
-  margin: 0; /* remove default margin */
-  padding: 0; /* remove padding if any */
+  height: 30vh;
+  margin: 0;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   background-size: cover;
   background-position: center;
   border-radius: 8px;
-  margin: 0; /* remove default margin */
+  margin: 0;
   overflow: hidden;
 }
 
@@ -337,7 +272,7 @@ a {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  background: rgba(0, 0, 0, 0.5);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -358,14 +293,12 @@ a {
   margin: 0;
 }
 
-
-
-/* Footer background & layout */
+/* Footer */
 .footer {
-  background: #111; /* dark black background */
+  background: #111;
   padding: 2rem 1rem;
   position: relative;
-  border-top: 1px solid #333; /* subtle dark border */
+  border-top: 1px solid #333;
 }
 
 .footer-container {
@@ -386,18 +319,17 @@ a {
 .footer-title {
   margin: 0;
   font-size: 1.3rem;
-  color: #f5f5f5; /* light gray text */
+  color: #f5f5f5;
 }
 
 .footer-copy {
   font-size: 0.85rem;
-  color: #aaa; /* lighter gray text */
+  color: #aaa;
 }
 
-/* Footer toggle button */
 .footer-link {
-  background: #f5f5f5; /* light button */
-  color: #111; /* dark text */
+  background: #f5f5f5;
+  color: #111;
   border: none;
   cursor: pointer;
   padding: 0.5rem 1rem;
@@ -407,22 +339,21 @@ a {
 }
 
 .footer-link:hover {
-  background: #e0e0e0; /* slightly darker hover */
+  background: #e0e0e0;
   color: #000;
 }
 
-/* InfoCard container positioning */
 .footer-card {
   position: absolute;
-  bottom: 100%; /* above the footer */
+  bottom: 100%;
   right: 1rem;
   width: 280px;
   z-index: 10;
 }
 
-/* InfoCard styles */
+/* InfoCard */
 .info-card {
-  background: #1f1f1f; /* dark gray card */
+  background: #1f1f1f;
   border-radius: 8px;
   padding: 1rem;
   color: #f5f5f5;
@@ -440,16 +371,15 @@ a {
 }
 
 .info-card a {
-  color: #0fcbff; /* bright white for readability */
-  text-decoration: underline; /* optional, makes it stand out */
+  color: #0fcbff;
+  text-decoration: underline;
   font-weight: 500;
   transition: color 0.2s ease;
 }
 
 .info-card a:hover {
-  color: #1e88e5; /* nice blue highlight on hover */
+  color: #1e88e5;
 }
-
 
 /* Button inside InfoCard */
 .info-card-button {
@@ -470,7 +400,6 @@ a {
 }
 
 /* Light/Dark theme */
-/* Default theme (light) */
 :root {
   --background-color: #eee;
   --content-bg: #fff;
@@ -521,7 +450,6 @@ body {
 }
 
 /* Theme switch button */
-
 .theme-switch {
   padding: 0.4rem 0.8rem;
   border: 1px solid #ccc;

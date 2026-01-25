@@ -1,20 +1,16 @@
 <template>
-    <!-- Page-level background -->
     <div
       class="page-background"
       style="background-image: url('/images/background2.jpg')"
     >
       <div class="home">
-        <!-- PageHeader -->
         <PageHeader
           title="Začiatočnícke akváriové vybavenie"
           subtitle="Tipy a odporúčania pre vaše prvé akvárium"
         backgroundImage="/images/blue.jpg"
         />
   
-        <!-- Content box -->
         <div class="content-box">
-          <!-- Introduction -->
           <section class="equipment-intro">
             <h2>Prečo správne vybavenie záleží</h2>
             <p>
@@ -28,7 +24,6 @@
             </p>
           </section>
   
-          <!-- Recommended Equipment -->
           <section class="equipment-list">
             <h2>Najdôležitejšie vybavenie</h2>
   
@@ -85,7 +80,6 @@
   ]"
 />
 
-          <!-- Tips section -->
           <section class="equipment-tips">
             <h2>Tipy pre začiatočníkov</h2>
             <ul>
@@ -97,7 +91,6 @@
             </ul>
           </section>
   
-          <!-- Call to action -->
           <section class="home-cta">
             <p>
               Chcete sa dozvedieť viac o začiatočníckom akváriovom vybavení a ďalších tipoch?
@@ -106,7 +99,7 @@
               Prejsť na stránku O projekte
             </button>
           </section>
-        </div> <!-- end content-box -->
+        </div>
       </div>
     </div>
   </template>

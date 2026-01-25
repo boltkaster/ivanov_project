@@ -1,20 +1,15 @@
 <template>
-  <!-- Page-level background -->
   <div
     class="page-background"
     style="background-image: url('/images/background1.jpg')"
   >
     <div class="home">
-      <!-- PageHeader stays the same -->
       <PageHeader
         title="Blue Depth Aquarium"
         subtitle="Objavte život pod hladinou"
         backgroundImage="/images/aero.jpg"
       />
-
-      <!-- Content box wrapping all text -->
       <div class="content-box">
-        <!-- Intro text section -->
         <section class="home-intro">
           <h2>Vitajte v Blue Depth Aquarium</h2>
           <p>
@@ -30,7 +25,6 @@
           </p>
         </section>
 
-        <!-- Recommendations section -->
         <section class="home-recommendations">
           <h2>Odporúčania pre vaše akvárium</h2>
           <p>
@@ -68,7 +62,6 @@
           </p>
         </section>
 
-        <!-- Highlights with InfoCards -->
         <section class="home-highlights">
           <h2>Čo u nás nájdete</h2>
 
@@ -93,8 +86,6 @@
             </InfoCard>
           </div>
         </section>
-
-        <!-- Call to action -->
         <section class="home-cta">
           <p>
             Chcete sa dozvedieť viac o projekte a jeho funkcionalite?
@@ -103,7 +94,7 @@
             Prejsť na stránku O projekte
           </button>
         </section>
-      </div> <!-- end content-box -->
+      </div>
 
     </div>
   </div>

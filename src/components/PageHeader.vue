@@ -25,7 +25,7 @@
       },
       backgroundImage: {
         type: String,
-        default: '' // URL of background image
+        default: ''
       }
     },
   

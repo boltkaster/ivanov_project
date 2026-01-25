@@ -1,20 +1,16 @@
 <template>
-    <!-- Page-level background -->
     <div
       class="page-background"
       style="background-image: url('/images/background3.jpg')"
     >
       <div class="home">
-        <!-- PageHeader -->
         <PageHeader
           title="Začiatočnícke ryby"
           subtitle="Odporúčané druhy pre vaše prvé akvárium"
           backgroundImage="/images/blue.jpg"
         />
   
-        <!-- Content box -->
         <div class="content-box">
-          <!-- Introduction -->
           <section class="fish-intro">
             <h2>Prečo vybrať správne ryby</h2>
             <p>
@@ -26,7 +22,6 @@
             </p>
           </section>
   
-          <!-- Recommended Fish -->
           <section class="fish-list">
             <h2>Odporúčané druhy</h2>
   
@@ -80,7 +75,6 @@
     { Name: 'Molinezia', Size: '5-7 cm', Compatibility: 'Peaceful', Notes: 'Farebná a odolná, vhodná pre začiatočníkov' }
   ]"
 />
-          <!-- Fish Care Tips -->
           <section class="fish-tips">
             <h2>Tipy pre začiatočníkov</h2>
             <ul>
@@ -91,7 +85,6 @@
               <li>Pravidelne čistite akvárium a kontrolujte zdravotný stav rýb.</li>
             </ul>
           </section>  
-          <!-- Call to action -->
           <section class="home-cta">
             <p>
               Chcete sa dozvedieť viac o začiatočníckych rybách a ich starostlivosti?
@@ -100,7 +93,7 @@
               Prejsť na stránku O projekte
             </button>
           </section>
-        </div> <!-- end content-box -->
+        </div>
       </div>
     </div>
   </template>
