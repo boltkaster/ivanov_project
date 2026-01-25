@@ -15,6 +15,6 @@
 import { RouterLink } from 'vue-router'
 export default {
   name: 'TheNavigation',
-  components: { RouterLink }, 
+  components: { RouterLink }
 }
 </script>

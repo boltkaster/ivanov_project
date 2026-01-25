@@ -15,32 +15,38 @@
         </button>
       </div>
 
-      <!-- Right: InfoCard -->
-      <div class="footer-section footer-card">
-        <InfoCard
-          v-if="showCard"
-          title="About this project"
-        >
-          <p>This project demonstrates Vue 3 fundamentals using the Options API.</p>
-          <p>It uses reusable components, Vue Router, and proper layout.</p>
-          <button class="info-card-button" @click="goToAbout">
-            Read More
-          </button>
-        </InfoCard>
-      </div>
+<!-- Right: InfoCard -->
+<div class="footer-section footer-card">
+  <InfoCard v-if="showCard" title="O projekte">
+    <p>
+      Táto webová stránka pomáha začiatočníkom objavovať svet akvárií, 
+      dozvedieť sa o rybách, vybavení a správnej starostlivosti.
+    </p>
+    <p>
+      Ponúka návody, tipy a interaktívny obsah, ktorý uľahčuje začiatky v akvaristike.
+    </p>
+    <button class="info-card-button" @click="goToAbout">
+      Viac informácií
+    </button>
+  </InfoCard>
+</div>
 
+    </div>
+    <div class="footer-section">
+      <ThemeSwitch />
     </div>
   </footer>
 </template>
 
 <script>
 import InfoCard from './InfoCard.vue'
-
+import ThemeSwitch from './ThemeSwitch.vue'
 export default {
   name: 'AppFooter',
 
   components: {
-    InfoCard
+    InfoCard,
+    ThemeSwitch
   },
 
   data() {

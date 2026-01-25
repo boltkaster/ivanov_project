@@ -283,28 +283,36 @@ a {
 
 /* Table */
 
+/* Table */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--content-bg); /* changeable via theme */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
 .custom-table th,
 .custom-table td {
   padding: 0.8rem 1rem;
   text-align: left;
+  color: var(--text-color); /* update text for theme */
 }
 
 .custom-table thead {
-  background: #1e88e5;
+  background: #1e88e5; /* keep header consistent */
   color: #fff;
 }
 
 .custom-table tbody tr:nth-child(even) {
-  background: #f2f2f2;
+  background: rgba(255,255,255,0.05); /* subtle alternating row color for dark/light */
 }
 
 .custom-table tbody tr:hover {
-  background: #e0f0ff;
+  background: rgba(30, 136, 229, 0.1); /* hover effect consistent in both themes */
 }
 
-.custom-table th {
-  font-weight: bold;
-}
 
 /* PageHeader */
 .page-header {
@@ -461,3 +469,69 @@ a {
   color: #000;
 }
 
+/* Light/Dark theme */
+/* Default theme (light) */
+:root {
+  --background-color: #eee;
+  --content-bg: #fff;
+  --text-color: #2c3e50;
+  --card-bg: #f5f5f5;
+  --card-text: #111;
+  --link-color: #1e88e5;
+  --navbar-bg: rgba(30, 50, 70, 0.85);
+  --footer-bg: #111;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --background-color: #111;
+  --content-bg: #1f1f1f;
+  --text-color: #f5f5f5;
+  --card-bg: #2c2c2c;
+  --card-text: #f5f5f5;
+  --link-color: #0fcbff;
+  --navbar-bg: rgba(20, 30, 40, 0.9);
+  --footer-bg: #111;
+}
+
+/* Apply variables */
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+.content-box {
+  background: var(--content-bg);
+  color: var(--text-color);
+}
+
+.info-card {
+  background: var(--card-bg);
+  color: var(--card-text);
+}
+
+.info-card a {
+  color: var(--link-color);
+}
+#nav {
+  background: var(--navbar-bg);
+}
+.footer {
+  background: var(--footer-bg);
+}
+
+/* Theme switch button */
+
+.theme-switch {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: all 0.2s ease;
+}
+.theme-switch:hover {
+  background: rgba(255,255,255,0.2);
+}
