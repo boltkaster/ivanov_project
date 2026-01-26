@@ -8,10 +8,11 @@
   import { useThemeStore } from '../stores/themes.js'
   
   export default {
-    setup() {
+  methods: {
+    toggle() {
       const store = useThemeStore()
-      const toggle = () => store.toggleTheme()
-      return { toggle }
+      store.toggleTheme()
     }
   }
+} 
   </script>

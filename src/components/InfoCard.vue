@@ -21,7 +21,6 @@
   <script>
   export default {
     name: 'InfoCard',
-  
     props: {
       title: {
         type: String,
